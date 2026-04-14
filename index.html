@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake Ultimate</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🐍 Snake Ultimate</h1>
+
+    <!-- CONTROLS -->
+    <div class="controls">
+      <div class="control-group">
+        <label for="level">Level</label>
+        <select id="level">
+          <option value="1">Level 1</option>
+          <option value="2">Level 2</option>
+          <option value="3">Level 3</option>
+          <option value="4">Level 4</option>
+          <option value="5">Level 5</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <label for="difficulty">Difficulty</label>
+        <select id="difficulty">
+          <option value="7">Easy</option>
+          <option value="5">Medium</option>
+          <option value="3">Hard</option>
+        </select>
+      </div>
+
+      <button onclick="startGame()" class="start-btn">▶ Start Game</button>
+    </div>
+
+    <!-- SCORE BOARD -->
+    <div class="scoreboard">
+      <p>Score: <span id="score">0</span></p>
+      <p>High Score: <span id="highScore">0</span></p>
+    </div>
+
+    <!-- GAME CANVAS -->
+    <div class="game-area">
+      <canvas id="game" width="400" height="400"></canvas>
+    </div>
+
+    <!-- GAME OVER MODAL -->
+    <div id="gameOverBox" class="game-over hidden">
+      <h2>💀 Game Over</h2>
+      <p>Try Again?</p>
+
+      <div class="buttons">
+        <button onclick="startGame()" class="restart-btn">Restart</button>
+        <button onclick="quitGame()" class="quit-btn">Quit</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

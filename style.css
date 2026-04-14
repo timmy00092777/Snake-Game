@@ -1,0 +1,35 @@
+body {
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  font-family: Arial;
+}
+
+canvas {
+  background: black;
+  border: 3px solid cyan;
+  margin-top: 20px;
+}
+
+.controls {
+  margin: 10px;
+}
+
+button, select {
+  padding: 8px;
+  margin: 5px;
+}
+
+#gameOverBox {
+  position: fixed;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #111;
+  padding: 20px;
+  border: 2px solid red;
+}
+
+.hidden {
+  display: none;
+}
